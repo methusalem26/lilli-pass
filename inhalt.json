@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "einstellungen": {
+    "sie": "Lilli",
+    "er": "Salem",
+    "telefon": "",
+    "monatsguthaben": 3,
+    "finalebonus": 5,
+    "adresse": "https://methusalem26.github.io/lilli-pass/"
+  },
+  "texte": {
+    "brief": "Liebe Lilli,\n\nwillkommen bei Urban Lilli, deinem ganz persönlichen Premium-Abo. Hier gibt es keine Yogakurse, sondern Kurse mit mir.\n\nBei jedem Kurs verdienst du Seelöwen-Credits. Die löst du bei mir ein: für Massagen, Frühstück ans Bett und ein paar besondere Dates.\n\nFrohe Weihnachten, meine Seelöwenprinzessin.\n\nDein Salem",
+    "finale": "Du hast jeden einzelnen Kurs geschafft. Damit bist du ab heute Platin-Mitglied, und zwar auf Lebenszeit.\n\nDanke für jede Runde, jedes Lachen und jeden Seelöwen.\n\nDein Salem"
+  },
+  "karten": [
+    {
+      "title": "Liquidrom",
+      "text": "Ein Abend im Liquidrom, nur wir zwei. Schwimmen, treiben lassen und die Unterwasser-Musik genießen.",
+      "preis": 6,
+      "type": "premium",
+      "num": 1
+    },
+    {
+      "title": "Reise nach Norwegen",
+      "text": "Eine gemeinsame Reise nach Norwegen. Wann und wohin genau, planen wir zusammen.",
+      "preis": 12,
+      "type": "premium",
+      "num": 2
+    },
+    {
+      "title": "Schick essen gehen",
+      "text": "Ein Abend in einem schicken Restaurant. Du suchst es aus.",
+      "preis": 6,
+      "type": "premium",
+      "num": 3
+    },
+    {
+      "title": "Theaterabend",
+      "text": "Ein Abend im Theater. Du suchst das Stück aus.",
+      "preis": 6,
+      "type": "premium",
+      "num": 4
+    },
+    {
+      "title": "Überraschungs-Date",
+      "text": "Salem überrascht dich. Ort und Uhrzeit erfährst du erst kurz vorher.",
+      "preis": 4,
+      "type": "premium",
+      "num": 5
+    },
+    {
+      "title": "Filmabend nach deiner Wahl",
+      "text": "Du wählst Film oder Serie, Salem besorgt die Snacks.",
+      "preis": 1,
+      "type": "checkin",
+      "num": 1
+    },
+    {
+      "title": "Eis-Einladung",
+      "text": "Ein Eis oder ein Getränk auf Salem.",
+      "preis": 1,
+      "type": "checkin",
+      "num": 2
+    },
+    {
+      "title": "Playlist-Macht",
+      "text": "Du bestimmst für einen ganzen Abend oder eine Fahrt die Musik.",
+      "preis": 1,
+      "type": "checkin",
+      "num": 3
+    },
+    {
+      "title": "Drei Komplimente",
+      "text": "Salem schreibt dir drei ehrliche Komplimente auf Zettel.",
+      "preis": 1,
+      "type": "checkin",
+      "num": 4
+    },
+    {
+      "title": "Kaffee oder Tee ans Bett",
+      "text": "Salem bringt dir Kaffee oder Tee ans Bett.",
+      "preis": 2,
+      "type": "checkin",
+      "num": 5
+    },
+    {
+      "title": "Bäcker-Morgen",
+      "text": "Salem holt Frühstück vom Bäcker.",
+      "preis": 2,
+      "type": "checkin",
+      "num": 6
+    },
+    {
+      "title": "Aufgabe abgeben",
+      "text": "Du suchst dir eine Haushaltsaufgabe aus, die Salem erledigt.",
+      "preis": 2,
+      "type": "checkin",
+      "num": 7
+    },
+    {
+      "title": "Taschenträger",
+      "text": "Salem trägt deine Einkäufe oder deine Taschen.",
+      "preis": 2,
+      "type": "checkin",
+      "num": 8
+    },
+    {
+      "title": "Massage 10 Minuten",
+      "text": "Zehn Minuten Massage von Salem.",
+      "preis": 3,
+      "type": "checkin",
+      "num": 9
+    },
+    {
+      "title": "Salem kocht für uns",
+      "text": "Salem kocht für uns beide, am liebsten dein Lieblingsessen.",
+      "preis": 3,
+      "type": "checkin",
+      "num": 10
+    },
+    {
+      "title": "Frühstück ans Bett",
+      "text": "Salem bringt dir ein richtiges Frühstück ans Bett.",
+      "preis": 4,
+      "type": "checkin",
+      "num": 11
+    },
+    {
+      "title": "Wunschkarte",
+      "text": "Du hast einen kleinen Wunsch frei. Salem erfüllt ihn, solange er machbar ist.",
+      "preis": 5,
+      "type": "checkin",
+      "num": 12
+    },
+    {
+      "mode": "duell",
+      "title": "Wortduell: Berliner Orte",
+      "text": "Wer nennt in 45 Sekunden mehr Berliner Stadtteile, Kieze oder Orte: Lilli oder Salem?",
+      "seconds": 45,
+      "kategorie": "Berliner Stadtteile, Kieze oder Orte",
+      "buchstabe": false,
+      "type": "kurs",
+      "num": 1
+    },
+    {
+      "mode": "duell",
+      "title": "Wortduell: Songtitel",
+      "text": "Wer nennt in 45 Sekunden mehr Songtitel: Lilli oder Salem?",
+      "seconds": 45,
+      "kategorie": "Songtitel",
+      "buchstabe": true,
+      "type": "kurs",
+      "num": 2
+    },
+    {
+      "mode": "duell",
+      "title": "Wortduell: Tiere",
+      "text": "Wer nennt in 45 Sekunden mehr Tiere: Lilli oder Salem?",
+      "seconds": 45,
+      "kategorie": "Tiere",
+      "buchstabe": true,
+      "type": "kurs",
+      "num": 3
+    },
+    {
+      "mode": "duell",
+      "title": "Wortduell: Film und Serie",
+      "text": "Wer nennt in 45 Sekunden mehr Filme oder Serien: Lilli oder Salem?",
+      "seconds": 45,
+      "kategorie": "Filme oder Serien",
+      "buchstabe": true,
+      "type": "kurs",
+      "num": 4
+    },
+    {
+      "mode": "duell",
+      "title": "Wortduell: Essen und Trinken",
+      "text": "Wer nennt in 45 Sekunden mehr Gerichte, Speisen oder Getränke: Lilli oder Salem?",
+      "seconds": 45,
+      "kategorie": "Gerichte, Speisen oder Getränke",
+      "buchstabe": true,
+      "type": "kurs",
+      "num": 5
+    },
+    {
+      "mode": "duell",
+      "title": "Wortduell: Städte und Länder",
+      "text": "Wer nennt in 45 Sekunden mehr Städte oder Länder: Lilli oder Salem?",
+      "seconds": 45,
+      "kategorie": "Städte oder Länder",
+      "buchstabe": true,
+      "type": "kurs",
+      "num": 6
+    },
+    {
+      "mode": "quiz",
+      "wer": "er",
+      "title": "Salem-Quiz: Alltag",
+      "text": "Wie gut kennst du Salem?",
+      "fragen": [
+        "Was ist Salems Lieblingsessen?",
+        "Welches Getränk bestellt Salem am häufigsten im Café?",
+        "Um wie viel Uhr steht Salem unter der Woche normalerweise auf?",
+        "Welche Farbe mag Salem am liebsten?",
+        "Welche Serie oder welchen Film schaut Salem immer wieder?",
+        "Was ist Salems Lieblingsort in Berlin?"
+      ],
+      "type": "kurs",
+      "num": 7
+    },
+    {
+      "mode": "quiz",
+      "wer": "sie",
+      "title": "Lilli-Quiz: Alltag",
+      "text": "Wie gut kennt Salem dich?",
+      "fragen": [
+        "Was ist Lillis Lieblingsessen?",
+        "Welches Getränk bestellt Lilli am häufigsten im Café?",
+        "Um wie viel Uhr steht Lilli unter der Woche normalerweise auf?",
+        "Welche Farbe mag Lilli am liebsten?",
+        "Welche Serie oder welchen Film schaut Lilli immer wieder?",
+        "Was ist Lillis Lieblingsort in Berlin?"
+      ],
+      "type": "kurs",
+      "num": 8
+    },
+    {
+      "mode": "quiz",
+      "wer": "er",
+      "title": "Salem-Quiz: Wir beide",
+      "text": "Wie gut kennst du Salem?",
+      "fragen": [
+        "Wo haben Salem und Lilli sich zum ersten Mal gesehen?",
+        "Was war an eurem ersten Date anders als geplant?",
+        "Welches Lied erinnert Salem an euch beide?",
+        "Was dachte Salem, als er Lilli kennenlernte?",
+        "Welchen Ort in Berlin verbindet Salem am meisten mit euch?",
+        "Was mag Salem an Lilli am meisten?"
+      ],
+      "type": "kurs",
+      "num": 9
+    },
+    {
+      "mode": "quiz",
+      "wer": "sie",
+      "title": "Lilli-Quiz: Wir beide",
+      "text": "Wie gut kennt Salem dich?",
+      "fragen": [
+        "Wo haben Salem und Lilli sich zum ersten Mal gesehen?",
+        "Was hatte Lilli beim ersten Date an?",
+        "Welches Lied gehört zu euch beiden?",
+        "Was dachte Lilli beim ersten Date über Salem?",
+        "Was ist Lillis schönste Erinnerung an euch beide?",
+        "Was mag Lilli an Salem am meisten?"
+      ],
+      "type": "kurs",
+      "num": 10
+    },
+    {
+      "mode": "stopp",
+      "title": "Stoppuhr-Duell: Klassik",
+      "text": "Wer von euch hat das bessere Zeitgefühl?",
+      "ziele": [
+        10,
+        15,
+        20
+      ],
+      "type": "kurs",
+      "num": 11
+    },
+    {
+      "mode": "stopp",
+      "title": "Stoppuhr-Duell: Kurz",
+      "text": "Wer von euch hat das bessere Zeitgefühl?",
+      "ziele": [
+        5,
+        8,
+        12
+      ],
+      "type": "kurs",
+      "num": 12
+    },
+    {
+      "mode": "stopp",
+      "title": "Stoppuhr-Duell: Lang",
+      "text": "Wer von euch hat das bessere Zeitgefühl?",
+      "ziele": [
+        20,
+        30,
+        40
+      ],
+      "type": "kurs",
+      "num": 13
+    },
+    {
+      "mode": "stopp",
+      "title": "Stoppuhr-Duell: Chaos",
+      "text": "Wer von euch hat das bessere Zeitgefühl?",
+      "ziele": [
+        7,
+        13,
+        17
+      ],
+      "type": "kurs",
+      "num": 14
+    },
+    {
+      "mode": "show",
+      "title": "Salem live: Verkaufsshow",
+      "text": "Salem verkauft dir in 60 Sekunden einen Gegenstand aus dem Raum. Danach bewertest du ihn.",
+      "seconds": 60,
+      "aufgabe": "Salem verkauft dir einen Gegenstand aus dem Raum. Du suchst den Gegenstand aus.",
+      "type": "kurs",
+      "num": 15
+    },
+    {
+      "mode": "show",
+      "title": "Salem live: Tanzkurs",
+      "text": "Salem tanzt 30 Sekunden Freestyle zu einem Lied, das du aussuchst. Danach bewertest du ihn.",
+      "seconds": 30,
+      "aufgabe": "Salem tanzt Freestyle zu deinem Lied.",
+      "type": "kurs",
+      "num": 16
+    },
+    {
+      "mode": "show",
+      "title": "Salem live: Porträt",
+      "text": "Salem zeichnet dich in 90 Sekunden. Danach bewertest du die Zeichnung.",
+      "seconds": 90,
+      "aufgabe": "Salem zeichnet ein Porträt von dir.",
+      "type": "kurs",
+      "num": 17
+    },
+    {
+      "mode": "show",
+      "title": "Salem live: Spontan-Gedicht",
+      "text": "Salem dichtet in 60 Sekunden ein Gedicht über dich. Danach bewertest du es.",
+      "seconds": 60,
+      "aufgabe": "Salem dichtet ein Gedicht über dich.",
+      "type": "kurs",
+      "num": 18
+    },
+    {
+      "mode": "show",
+      "title": "Salem live: Plank",
+      "text": "Salem hält 30 Sekunden den Unterarmstütz. Du stoppst die Zeit und bewertest hinterher die Haltung.",
+      "seconds": 30,
+      "aufgabe": "Salem hält 30 Sekunden den Unterarmstütz.",
+      "type": "kurs",
+      "num": 19
+    },
+    {
+      "mode": "show",
+      "title": "Salem live: Karaoke",
+      "text": "Salem singt den Refrain eines Liedes, das du aussuchst. Danach bewertest du ihn.",
+      "seconds": 45,
+      "aufgabe": "Salem singt den Refrain deines Liedes.",
+      "type": "kurs",
+      "num": 20
+    },
+    {
+      "mode": "show",
+      "title": "Salem live: Komplimente",
+      "text": "Salem macht dir in 60 Sekunden so viele verschiedene Komplimente wie möglich. Keins darf sich wiederholen. Danach bewertest du ihn.",
+      "seconds": 60,
+      "aufgabe": "Salem macht dir so viele verschiedene Komplimente wie möglich.",
+      "type": "kurs",
+      "num": 21
+    },
+    {
+      "title": "Willkommensbonus",
+      "text": "Schön, dass du Mitglied bist. Hier sind deine ersten Credits.",
+      "credits": 2,
+      "type": "bonus",
+      "num": 1
+    },
+    {
+      "title": "Treuebonus",
+      "text": "Weil du so nett bist. Das gibt es nur für Premium-Mitglieder.",
+      "credits": 1,
+      "type": "bonus",
+      "num": 2
+    },
+    {
+      "title": "Stammgast-Bonus",
+      "text": "Weil du so oft Recht hast. Das verdient ein Extra.",
+      "credits": 1,
+      "type": "bonus",
+      "num": 3
+    },
+    {
+      "title": "Probetraining",
+      "text": "Salem trainiert heute, du schaust zu und bekommst trotzdem Credits.",
+      "credits": 1,
+      "type": "bonus",
+      "num": 4
+    },
+    {
+      "title": "Empfehlungsbonus",
+      "text": "Du hast Salem empfohlen, und er hat sich bewährt.",
+      "credits": 1,
+      "type": "bonus",
+      "num": 5
+    },
+    {
+      "title": "Überraschungs-Boost",
+      "text": "Ein kleiner Boost zum richtigen Zeitpunkt.",
+      "credits": 1,
+      "type": "bonus",
+      "num": 6
+    },
+    {
+      "type": "kurs",
+      "num": 22,
+      "mode": "einig",
+      "title": "Wer von uns: Alltag",
+      "text": "Seid ihr euch einig, wer von euch gemeint ist?",
+      "fragen": [
+        "Wer von uns schläft eher auf dem Sofa ein?",
+        "Wer braucht morgens länger im Bad?",
+        "Wer wird schneller grummelig, wenn er Hunger hat?",
+        "Wer vergisst eher, die Pflanzen zu gießen?",
+        "Wer sucht öfter seinen Schlüssel?",
+        "Wer sagt nach einem Streit zuerst Entschuldigung?"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 23,
+      "mode": "einig",
+      "title": "Wer von uns: Abenteuer",
+      "text": "Seid ihr euch einig, wer von euch gemeint ist?",
+      "fragen": [
+        "Wer von uns würde eher spontan nach Norwegen fliegen?",
+        "Wer würde in der Wildnis länger überleben?",
+        "Wer würde eher einen Seelöwen adoptieren?",
+        "Wer geht in der Karaoke-Bar zuerst auf die Bühne?",
+        "Wer schläft im Liquidrom eher ein?",
+        "Wer würde sich eher spontan ein Tattoo stechen lassen?"
+      ]
+    }
+  ]
+}
