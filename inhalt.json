@@ -1,0 +1,1141 @@
+{
+  "version": 2,
+  "stand": 9,
+  "einstellungen": {
+    "sie": "Lilli",
+    "er": "Salem",
+    "telefon": "",
+    "monatsguthaben": 3,
+    "finalebonus": 5,
+    "adresse": "https://methusalem26.github.io/lilli-pass/"
+  },
+  "texte": {
+    "brief": "Liebe Lilli,\n\nherzlichen Glückwunsch zu deiner neuen Mitgliedschaft. Yogamatte und Spind brauchst du hier nicht, die Kurse finden mit mir statt.\n\nFür jeden Kurs bekommst du Seelöwen-Credits. Damit checkst du bei mir ein: für Massagen, Blumen, Frühstück ans Bett und ein paar Abende, auf die ich mich selbst schon freue.\n\nKündigen kannst du leider nicht. Das steht im Kleingedruckten.\n\nDein Salem",
+    "finale": "Du hast jeden einzelnen Kurs geschafft. Damit bist du Platin-Mitglied, und zwar auf Lebenszeit.\n\nIch würde jeden davon sofort noch einmal mit dir machen.\n\nDein Salem",
+    "sprueche": [
+      "Pulsmessung ergab: Meiner geht hoch, wenn du reinkommst.",
+      "Ich bin der König der Tiere. Du bist die Chefin vom König.",
+      "Heute auf dem Plan: Umarmung, drei Sätze, je zehn Sekunden.",
+      "Ich habe nachgerechnet: Du ziehst mich stärker an als die Erde.",
+      "Technik-Tipp: Kopf hoch, sonst rutscht die Krone.",
+      "Mein Brüllen hört man kilometerweit. Bei dir kommt nur Schnurren raus.",
+      "Der Kurs Rechthaben ist heute leider ausgebucht. Von dir.",
+      "Trink genug Wasser. Du bist schließlich ein Seelöwe.",
+      "Eilmeldung: Seelöwin erneut zur Schönsten im Becken gewählt. Jury befangen.",
+      "Dehnübung des Tages: rüberlehnen und Kuss abholen.",
+      "Löwen schlafen bis zu zwanzig Stunden am Tag. Ich wäre bereit, das mit dir nachzustellen.",
+      "Deine Form heute: königlich.",
+      "Wetterbericht: hohe Wahrscheinlichkeit für Umarmungen, gegen Abend Kuscheln.",
+      "Regeneration ist auch Training. Bleib liegen.",
+      "Mähne sitzt, Laune sitzt, fehlst nur du.",
+      "Du musst heute nichts beweisen. Mitglied bleibst du sowieso.",
+      "Quantenphysik ist, wenn ich gleichzeitig arbeite und bei dir bin.",
+      "Heute zählt jeder Schritt. Auch der zum Kühlschrank.",
+      "Ich wollte heute Gazellen jagen. Dann fiel mir ein, dass die Serie weitergeht.",
+      "Aufwärmen nicht vergessen. Ich stelle mich als Wärmequelle zur Verfügung.",
+      "Kleine Erinnerung: Du bist jemandes Lieblingsmensch. Rate mal, wessen.",
+      "Die Ringbahn fährt im Kreis. Meine Gedanken auch, immer um dich.",
+      "Einmal lächeln trainiert viele Muskeln. Mach mal vor.",
+      "Achtung, frisch gebürstete Mähne. Reingreifen erwünscht.",
+      "Heute nur leichte Belastung: mich ertragen.",
+      "Persönliche Bestleistung: Ich habe elf Minuten nicht an dich gedacht. Da habe ich geschlafen.",
+      "Falls heute alles nervt: Ich nerve wenigstens liebevoll.",
+      "Ein Löwe teilt sein Essen nicht. Außer Pommes, und nur mit dir.",
+      "Heute Beintag. Also: Beine hoch.",
+      "Laut Messung bist du heute zu 100 Prozent Lilli. Bester Wert aller Zeiten.",
+      "Ich bin nicht eifersüchtig auf deine Decke. Wir reden nur nicht miteinander.",
+      "Neue Studie, durchgeführt von mir: Küsse helfen gegen Montage. Auch dienstags.",
+      "Ausdauer kannst du. Du hältst es ja mit mir aus.",
+      "Berlin hat Millionen Einwohner, und ich habe die Beste erwischt.",
+      "Vorsicht, dieser Löwe beißt nicht. Er knabbert höchstens an deinem Croissant.",
+      "Dein Lachen hat heute Auftritt. Bitte pünktlich.",
+      "Faulenzen ist eine Sportart. Du hast Talent.",
+      "Ich habe der Sonne gesagt, sie soll sich anstrengen. Du bist Konkurrenz.",
+      "Halbzeitansprache: Du machst das großartig. Trinkpause.",
+      "Falls du mich suchst: Ich bin der mit der Mähne und dem verliebten Blick.",
+      "Löwen erkennen ihr Rudel am Geruch. Ich erkenne dich am Augenrollen.",
+      "Kommando zurück: Heute wird nicht geschwitzt, heute wird gekuschelt.",
+      "Energieerhaltung: Alles, was ich an Liebe reinstecke, kommt als Augenrollen zurück. Passt.",
+      "Heute im Angebot: ich. Verfügbar ab sofort.",
+      "Falls dir heute niemand applaudiert: Stell dir einen klatschenden Seelöwen vor. Ach, warte.",
+      "Protokoll: acht Uhr, an Lilli gedacht. Acht Uhr eins, ebenfalls. Rest des Tages siehe oben.",
+      "Ich übe gerade, böse zu gucken. Klappt nicht, ich habe dein Foto offen.",
+      "Schultern locker, Kiefer locker, Erwartungen an mich auch locker.",
+      "Heute ist ein guter Tag, um nichts zu müssen.",
+      "Notfallplan für schlechte Laune: mich anrufen, meckern, auflegen, besser fühlen.",
+      "Die Krone sitzt schief. Lass so. Sieht nach Macht aus.",
+      "Rudelregel eins: Wer friert, darf näher rücken. Regel zwei: Wer nicht friert, auch.",
+      "Wissenschaftlich betrachtet bist du ein Wunder. Menschlich betrachtet auch.",
+      "Ich würde für dich durchs Feuer gehen. Durch den Regen auch, wenn du den Schirm hältst.",
+      "Dein Rücken bekommt heute Grüße. Von meinen Händen.",
+      "Kein Filter der Welt kommt gegen deine Bettfrisur an.",
+      "Ich habe heute dreimal gebrüllt. Zweimal aus Stolz, einmal wegen der U-Bahn.",
+      "Merke: Wer mit einem Löwen zusammen ist, darf ruhig mal fauchen.",
+      "Du bist wie WLAN. Sobald du da bist, funktioniert alles.",
+      "Heutiger Kalorienverbrauch durch Vermissen: enorm.",
+      "Bevor du losgehst: Krone, Schlüssel, Kuss. In dieser Reihenfolge.",
+      "Schau in den Spiegel und sag „Wow“. Ich wiederhole es später live.",
+      "Ein Seelöwe kann minutenlang die Luft anhalten. Ich auch, wenn du reinkommst.",
+      "Heute gilt: erst du, dann der Rest.",
+      "Ich habe dich in meinen Kalender eingetragen. Ganztägig, wiederholt sich täglich.",
+      "Trainingsplan für Faule: Augen zu, an uns denken, fertig.",
+      "Falls du heute müde bist: Löwen nennen das Vormittag.",
+      "Wenn du heute stolperst, dann bitte in meine Richtung.",
+      "Ich habe meine Mähne für dich gekämmt. Man sieht es nicht. Es war trotzdem Arbeit.",
+      "Heute ist Weltlillitag. Wie gestern. Und morgen.",
+      "Kompliment des Tages: Du hast einen hervorragenden Männergeschmack.",
+      "Ich bin halb Raubtier, halb Wärmflasche. Such dir eine Hälfte aus.",
+      "Das Universum dehnt sich aus. Trotzdem hätte ich dich gern näher bei mir.",
+      "Coach-Regel: Nach dem Training wird gekuschelt. Das Training ist optional.",
+      "Ich habe heute früh gebrüllt, damit die Vögel leiser sind. Gern geschehen.",
+      "Du bist der Grund, warum dieser Löwe zahm wirkt.",
+      "Statusbericht aus dem Rudel: alles gut, nur du fehlst.",
+      "Heute ist ein Tag für große Taten. Oder für ein großes Stück Kuchen.",
+      "Wenn es brummt, ist das kein Handy. Das bin ich beim Schnurren.",
+      "Falls du zweifelst: Ich nicht.",
+      "Dein Kaffee und ich haben etwas gemeinsam: Ohne uns geht es, aber warum sollte es.",
+      "Heute Blödsinn-Tag. Ich fange an.",
+      "Wenn ich eine Kapuze wäre, wäre ich deine.",
+      "Trainingsziel der Woche: einmal mehr lachen als letzte Woche.",
+      "Ich habe im Lexikon unter „süß“ nachgeschlagen. Dein Foto fehlt, ich habe mich beschwert.",
+      "Heute bitte nichts Schweres heben. Dafür hast du einen Löwen.",
+      "Dein Lieblingslöwe meldet sich zum Dienst.",
+      "Fun Fact: Seelöwen können klatschen. Löwen können nur bewundern.",
+      "Zwischenstand: Lilli führt. In welcher Disziplin? In allen.",
+      "Ende der Durchsage: Ich mag dich sehr."
+    ],
+    "antippen": [
+      "Rrrr.",
+      "Noch mal. Weiter links.",
+      "Das war mein Ohr. Weitermachen.",
+      "Vorsicht, kitzlig.",
+      "Ich bin ein gefährliches Raubtier. Bitte ernst nehmen.",
+      "Du darfst das. Nur du.",
+      "Schnurren ist keine Schwäche.",
+      "Hast du saubere Flossen?",
+      "Der Bauch ist Premium-Bereich.",
+      "Ich tue nur so, als würde ich schlafen.",
+      "Das kostet dich einen Kuss.",
+      "Wenn du aufhörst, brülle ich.",
+      "Mähne verwuscheln ist erlaubt.",
+      "Ich zähle mit. Bisher zu wenig.",
+      "Hinterm Ohr ist der Schalter für gute Laune.",
+      "Pfote drauf.",
+      "Du hast mich gerufen?",
+      "Frag mich was. Ich bin weise.",
+      "Ich bin nicht dick, das ist Winterfell.",
+      "Roaarr! Entschuldigung. Reflex.",
+      "Hier entlang zur Kuschelzone.",
+      "Fünf Sterne für diese Streicheltechnik.",
+      "Bitte nicht füttern. Außer mit Pommes.",
+      "Ich war mal wild. Dann kamst du.",
+      "Achtung, gleich lege ich den Kopf auf deinen Schoß.",
+      "Psst. Ich höre deinem Herz zu.",
+      "Noch einmal, und ich folge dir nach Hause.",
+      "Meine Mähne, deine Regeln."
+    ],
+    "orakel": [
+      "Ja. Der Löwe hat gesprochen.",
+      "Nein. Aber süß, dass du fragst.",
+      "Nur, wenn es danach Pommes gibt.",
+      "Auf jeden Fall. Krone auf und los.",
+      "Die Mähne sagt ja, der Bauch sagt Hunger.",
+      "Schlaf eine Nacht drüber. Am besten neben mir.",
+      "Unbedingt. Und nimm mich mit.",
+      "Das weißt du doch längst.",
+      "Nein. Und ich habe dabei sehr streng geguckt.",
+      "Ja, aber tu so, als wäre es meine Idee gewesen.",
+      "Erst essen, dann entscheiden.",
+      "Meine Kristallkugel ist in der Reinigung. Also ja.",
+      "Lieber nicht. Lieber kuscheln.",
+      "Wenn du lächelst, ist die Antwort ja.",
+      "Frag noch mal, ich war abgelenkt. Von dir.",
+      "Rrrr. Das heißt ja.",
+      "Vernünftig wäre nein. Also ja.",
+      "Heute nicht. Morgen mit Anlauf.",
+      "Ja. Eine Begründung folgt nie.",
+      "Wirf eine Münze. Bei Kopf ja, bei Zahl auch.",
+      "Nur mit Sonnenbrille.",
+      "Der Seelöwenrat hat getagt: einstimmig ja."
+    ],
+    "missionen": [
+      "Schick Salem ein Foto von etwas, das wie ein Seelöwe aussieht.",
+      "Trink jetzt ein Glas Wasser. Ja, jetzt.",
+      "Hör ein Lied, das ihr beide mögt, und schick es ihm.",
+      "Klatsch einmal wie ein Seelöwe. Ganz leise, falls jemand guckt.",
+      "Denk dir einen Kosenamen aus, den noch niemand benutzt hat.",
+      "Mach heute eine Sache nur für dich.",
+      "Geh einen Umweg durch eine Straße, die du nicht kennst.",
+      "Erzähl Salem das Lustigste, was dir heute passiert ist.",
+      "Gähn einmal wie ein Löwe.",
+      "Such im Supermarkt etwas, das du noch nie probiert hast.",
+      "Zieh etwas an, in dem du dich königlich fühlst.",
+      "Mach ein Foto vom Himmel.",
+      "Umarm jemanden drei Sekunden länger als sonst.",
+      "Tanz, bis das Wasser kocht.",
+      "Rate, was Salem gerade denkt. Dann frag ihn.",
+      "Schick Salem eine Sprachnachricht nur aus Geräuschen.",
+      "Iss etwas Knuspriges, möglichst laut.",
+      "Lass heute eine Aufgabe einfach liegen.",
+      "Überleg dir, was ihr in Norwegen als Erstes esst.",
+      "Erfinde einen Feiertag für heute.",
+      "Streck dich dreimal wie eine Katze.",
+      "Sag heute jemandem etwas Nettes. Dir selbst zählt auch.",
+      "Such das älteste Foto von euch beiden im Handy.",
+      "Fünf Minuten Handy weg. Nach dieser Nachricht.",
+      "Sag einmal Nein, wenn du Nein meinst.",
+      "Schreib Salem das erste Wort, das dir zu ihm einfällt.",
+      "Geh heute zehn Minuten früher ins Bett.",
+      "Sag Salem, was letzte Woche dein liebster Moment mit ihm war.",
+      "Lies die Karte ganz unten im Stapel. Nicht einlösen, nur freuen."
+    ],
+    "seeloewe": [
+      "Ork!",
+      "Ork, ork!",
+      "Hast du Fisch?",
+      "Ich bin Royalty.",
+      "Vorsicht, die Frisur.",
+      "Noch mal!",
+      "Ich kann klatschen. Guck.",
+      "Fünf Sterne, würde mich wieder antippen.",
+      "Psst. Halt mich mal länger gedrückt.",
+      "Krone verrutscht? Nein. Gut.",
+      "Das kitzelt an der Flosse.",
+      "Ork heißt: Ich mag dich.",
+      "Ich glänze heute von allein.",
+      "Lange drücken. Vertrau mir."
+    ]
+  },
+  "tage": [
+    {
+      "datum": "31.12.",
+      "title": "Letztes Training des Jahres",
+      "text": "Heute zählt Sekt als Flüssigkeitszufuhr. Danke für dieses Jahr mit dir.",
+      "credits": 1
+    },
+    {
+      "datum": "01.01.",
+      "title": "Guter Vorsatz",
+      "text": "Mehr Seelöwe, weniger Stress. Der erste Credit im neuen Jahr geht an dich.",
+      "credits": 1
+    },
+    {
+      "datum": "14.02.",
+      "title": "Valentinstag",
+      "text": "Ich brauche keinen Feiertag, um dich toll zu finden. Aber ich nehme ihn gern mit.",
+      "credits": 2
+    },
+    {
+      "datum": "01.04.",
+      "title": "Preiserhöhung",
+      "text": "Ab heute kostet jeder Check-in 400 Credits. April, April. Hier ist einer geschenkt.",
+      "credits": 1
+    },
+    {
+      "datum": "24.12.",
+      "title": "Frohe Weihnachten",
+      "text": "Deine Mitgliedschaft läuft natürlich weiter. Frohe Weihnachten, meine Seelöwenprinzessin.",
+      "credits": 3
+    }
+  ],
+  "karten": [
+    {
+      "type": "kurs",
+      "num": 1,
+      "mode": "slf",
+      "title": "Von A bis Seelöwe",
+      "text": "Dein Kopf muss heute schneller sein als deine Hand.",
+      "kategorien": [
+        "Stadt",
+        "Land",
+        "Fluss",
+        "Tier",
+        "Etwas zu essen",
+        "Name für einen Seelöwen"
+      ],
+      "runden": 3,
+      "seconds": 90
+    },
+    {
+      "type": "kurs",
+      "num": 2,
+      "mode": "flasche",
+      "title": "Sie zeigt auf dich",
+      "text": "Sie hat keinen Mund und bestimmt trotzdem alles.",
+      "runden": 6,
+      "wahrheit": [
+        "Was war dein erster Gedanke, als du mich gesehen hast?",
+        "Welche Marotte von mir findest du heimlich süß?",
+        "Welche Nachricht an mich hast du getippt und dann doch gelöscht?",
+        "Wann hast du mich zuletzt ein kleines bisschen angeschwindelt?",
+        "Was machst du nur, wenn wirklich niemand zuschaut?",
+        "Welches Kleidungsstück von mir würdest du gern verschwinden lassen?",
+        "Welcher Song ist dir peinlich, obwohl du jedes Wort kannst?",
+        "Wovor hattest du bei unserem ersten Date am meisten Angst?",
+        "Was wolltest du mir schon immer sagen, ohne dass ich lache?",
+        "Wobei tust du nur so, als könntest du es?"
+      ],
+      "pflicht": [
+        "Sprich bis zur nächsten Runde wie ein Navigationsgerät.",
+        "Mach eine Minute lang einen Seelöwen nach. Mit Klatschen und Geräuschen.",
+        "Lass dir von der anderen Person 30 Sekunden lang die Haare stylen.",
+        "Zeig das neueste Foto in deiner Galerie und erklär es.",
+        "Gib der anderen Person drei Küsse, jeden an eine andere Stelle.",
+        "Halte eine Dankesrede, als hättest du gerade den Oscar für diese Beziehung gewonnen.",
+        "Tanz 30 Sekunden ohne Musik. Die andere Person klatscht den Takt.",
+        "Mach drei Komplimente, ohne die Wörter schön, süß und toll zu benutzen.",
+        "Lass dich mit geschlossenen Augen füttern und rate, was es ist.",
+        "Ruf ein Taxi. Aber nur mit Pantomime."
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 3,
+      "mode": "stirn",
+      "title": "Brett vorm Kopf",
+      "text": "Alle wissen es. Nur du nicht.",
+      "seconds": 60,
+      "woerter": [
+        "Fernsehturm",
+        "Späti",
+        "Türsteher",
+        "Ringbahn",
+        "Club-Mate",
+        "Currywurst",
+        "Mauerpark",
+        "Bürgeramt",
+        "Tempelhofer Feld",
+        "Pfandflasche",
+        "Fahrkartenkontrolle",
+        "Döner",
+        "Flohmarkt",
+        "Landwehrkanal",
+        "Baustelle",
+        "Wannsee",
+        "E-Scooter",
+        "Siegessäule",
+        "Hinterhof",
+        "Zoo",
+        "Schienenersatzverkehr",
+        "Admiralbrücke",
+        "Teufelsberg",
+        "Straßenmusiker",
+        "Techno",
+        "Wohnungsbesichtigung",
+        "Berliner Schnauze",
+        "Ampelmännchen",
+        "Weihnachtsmarkt",
+        "Falafel"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 4,
+      "mode": "telepathie",
+      "title": "Zwei Köpfe, ein Funk",
+      "text": "Reden ist hier verboten. Denken nicht.",
+      "paare": [
+        "Meer | Berge",
+        "Frühstück im Bett | Brunch im Café",
+        "Sonnenaufgang | Sonnenuntergang",
+        "Clubnacht | Sofaabend",
+        "Süß | Salzig",
+        "Zelt | Hotel",
+        "Hund | Katze",
+        "Zu früh da | Zu spät da"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 5,
+      "mode": "show",
+      "title": "Coach in Not",
+      "text": "Diesmal schwitzt nur einer. Du bist es nicht.",
+      "seconds": 60,
+      "aufgaben": [
+        "Salem läuft drei Mal Catwalk, jedes Mal in einem anderen Outfit. Er kommentiert sich selbst.",
+        "Salem berichtet als Nachrichtensprecher live über euren heutigen Tag.",
+        "Salem verkauft dir eine einzelne Socke wie im Teleshopping.",
+        "Salem zeichnet ein Porträt von dir, ohne aufs Papier zu schauen.",
+        "Salem tanzt zu einem Lied, das du aussuchst. Ohne Pause.",
+        "Salem erklärt dir Quantenphysik als Gutenachtgeschichte."
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 6,
+      "mode": "bombe",
+      "title": "Heiße Ware",
+      "text": "Bloß nicht zu lange festhalten.",
+      "kategorien": [
+        "Dinge, die man im Späti kauft",
+        "Ausreden fürs Zuspätkommen",
+        "U-Bahnhöfe in Berlin",
+        "Sachen, die knusprig sind",
+        "Tiere, die besser schwimmen als wir"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 7,
+      "mode": "einig",
+      "title": "Finger hoch",
+      "text": "Mit dem Finger zeigt man nicht. Heute schon.",
+      "fragen": [
+        "Wer würde in einer Reality-Show als Erstes rausfliegen?",
+        "Wer verläuft sich trotz Handy?",
+        "Wer isst öfter das letzte Stück weg?",
+        "Wer würde spontan einen Seelöwen adoptieren?",
+        "Wer braucht länger, um eine Serie auszusuchen?",
+        "Wer hatte bei der letzten Diskussion eigentlich recht?",
+        "Wer tanzt peinlicher, aber mit mehr Herz?",
+        "Wer überlebt länger, wenn die Zombies kommen?"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 8,
+      "mode": "kuss",
+      "title": "Präzisionsarbeit",
+      "text": "Auf die Uhr schauen wäre geschummelt.",
+      "ziele": [
+        8,
+        15,
+        25
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 9,
+      "mode": "slf",
+      "title": "Nachtschicht am Späti",
+      "text": "Berlin, streng alphabetisch.",
+      "kategorien": [
+        "Ort in Berlin",
+        "Etwas aus dem Späti",
+        "Grund, warum die Bahn nicht kommt",
+        "Name für einen Club",
+        "Beruf, den es nur in Berlin gibt",
+        "Beleidigung für Tauben"
+      ],
+      "runden": 3,
+      "seconds": 90
+    },
+    {
+      "type": "kurs",
+      "num": 10,
+      "mode": "wuerfel",
+      "title": "Zimmerservice",
+      "text": "Der Zufall gibt die Befehle, Salem führt sie aus.",
+      "wer": "er",
+      "runden": 5,
+      "links": [
+        "Kuss",
+        "Massage",
+        "Streicheln",
+        "Kompliment",
+        "Kitzeln",
+        "🌶️"
+      ],
+      "rechts": [
+        "Hand",
+        "Nacken",
+        "Stirn",
+        "Schulter",
+        "Wange",
+        "🌶️"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 11,
+      "mode": "quiz",
+      "title": "Akte Salem",
+      "text": "Mal sehen, was du in all der Zeit ermittelt hast.",
+      "wer": "er",
+      "fragen": [
+        "Womit bekommt man Salem garantiert wach?",
+        "Welches Thema darfst du bei Salem nie anfangen, wenn du in zehn Minuten losmusst?",
+        "Was bestellt Salem, wenn er sich nicht entscheiden kann?",
+        "Welches Geräusch macht Salem, wenn er sich erschreckt? Bitte vormachen.",
+        "Worauf ist Salem stolz, gibt es aber nicht zu?",
+        "Welchen Satz sagt Salem gefühlt zehnmal am Tag?",
+        "Was wollte Salem als Kind werden?",
+        "Was würde Salem zuerst retten, wenn es brennt? Du zählst nicht."
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 12,
+      "mode": "nie",
+      "title": "Unschuldslämmer",
+      "text": "Eine Runde für Leute mit Vergangenheit.",
+      "saetze": [
+        "Ich bin noch nie in der Bahn eingeschlafen und an der Endstation aufgewacht.",
+        "Ich habe noch nie so getan, als hätte ich eine Nachricht nicht gesehen.",
+        "Ich habe noch nie ein Geschenk weiterverschenkt.",
+        "Ich habe noch nie auf einem fremden Profil aus Versehen ein uraltes Foto geliked.",
+        "Ich bin noch nie an einer Clubtür abgewiesen worden.",
+        "Ich habe noch nie im Kino geknutscht und den halben Film verpasst.",
+        "Ich habe noch nie einen Streit vor dem Spiegel geübt.",
+        "Ich war noch nie nachts baden."
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 13,
+      "mode": "stirn",
+      "title": "Im Streichelzoo",
+      "text": "Es wird laut, und niemand sagt ein Wort.",
+      "seconds": 60,
+      "woerter": [
+        "Seelöwe",
+        "Faultier",
+        "Flamingo",
+        "Krabbe",
+        "Pinguin",
+        "Giraffe",
+        "Chihuahua",
+        "Qualle",
+        "Gorilla",
+        "Hamster",
+        "Schwan",
+        "Krokodil",
+        "Waschbär",
+        "Kamel",
+        "Huhn",
+        "Känguru",
+        "Schlange",
+        "Eule",
+        "Frosch",
+        "Elefant",
+        "Katze",
+        "Hummer",
+        "Igel",
+        "Pferd",
+        "Biene",
+        "Hai",
+        "Pfau",
+        "Schildkröte",
+        "Specht",
+        "Lama"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 14,
+      "mode": "reden",
+      "title": "Nur wir zwei",
+      "text": "Kein Timer, keine Eile. Tee schadet nicht.",
+      "fragen": [
+        "Welcher ganz normale Tag mit mir war für dich ein perfekter Tag?",
+        "Was hast du durch mich zum ersten Mal ausprobiert?",
+        "Welche Kleinigkeit soll ich nie aufhören zu tun?",
+        "Worüber haben wir am meisten gelacht?",
+        "Wann warst du richtig stolz auf mich?",
+        "Was möchtest du in Norwegen unbedingt mit mir erleben?",
+        "Welchen Ort in Berlin verbindest du mit uns?",
+        "Was brauchst du gerade am meisten von mir?"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 15,
+      "mode": "flasche",
+      "title": "Sie zeigt wieder auf dich",
+      "text": "Gleiche Regeln, spätere Uhrzeit.",
+      "chili": true,
+      "runden": 6,
+      "wahrheit": [
+        "Welches Kompliment von mir hat dich am meisten aus dem Konzept gebracht?",
+        "In welchem Moment fandest du mich unwiderstehlich, und ich habe es nicht gemerkt?",
+        "Welchen Kuss von uns würdest du gern noch einmal erleben?",
+        "Womit kriege ich dich sofort rum?",
+        "Wo sollten wir uns unbedingt mal küssen?",
+        "Was habe ich an, wenn du an mich denkst?",
+        "Welche Frage traust du dich nicht zu stellen? Jetzt ist der Moment.",
+        "🌶️ Chili-Frage: Die andere Person darf dich alles fragen. Die App hört weg."
+      ],
+      "pflicht": [
+        "Flüstere der anderen Person ins Ohr, was du heute noch vorhast.",
+        "Massiere der anderen Person eine Minute lang den Nacken.",
+        "Schaut euch 60 Sekunden in die Augen. Wer zuerst lacht, gibt einen Kuss.",
+        "Küss die andere Person so, als hättet ihr euch drei Monate nicht gesehen.",
+        "Beschreib die andere Person wie in einem Liebesroman. Mindestens drei Sätze.",
+        "Tanzt ein halbes Lied lang ganz eng. Die andere Person sucht es aus.",
+        "🌶️ Chili-Pflicht: Die andere Person entscheidet. Die App schaut weg.",
+        "🌶️ Chili-Pflicht: Du entscheidest. Die App weiß von nichts."
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 16,
+      "mode": "show",
+      "title": "Zugabe!",
+      "text": "Er hatte gehofft, du hättest es vergessen.",
+      "seconds": 60,
+      "aufgaben": [
+        "Salem singt einen Refrain, den du aussuchst. Als Opernsänger.",
+        "Salem synchronisiert eine Filmszene, bei der der Ton aus ist. Alle Rollen.",
+        "Salem dichtet ein Liebesgedicht mit den Wörtern Seelöwe, Ringbahn und Käsebrot.",
+        "Salem spielt euer erstes Date nach. In beiden Rollen.",
+        "Salem hält eine Lobrede auf dich, als würdest du einen Preis fürs Lebenswerk bekommen.",
+        "Salem macht dich eine Minute lang nach. Auf eigene Gefahr."
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 17,
+      "mode": "luege",
+      "title": "Pokerface",
+      "text": "Einer von euch erzählt gleich Quatsch.",
+      "themen": [
+        "Schulzeit",
+        "Reisen",
+        "Peinliche Momente",
+        "Bevor wir uns kannten"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 18,
+      "mode": "slf",
+      "title": "Das kleine Kuss-ABC",
+      "text": "Buchstaben mit Nebenwirkungen.",
+      "kategorien": [
+        "Kosename",
+        "Ort für einen Kuss",
+        "Ausrede, um im Bett zu bleiben",
+        "Kompliment",
+        "Idee für ein Date",
+        "Lied für uns"
+      ],
+      "runden": 3,
+      "seconds": 90
+    },
+    {
+      "type": "kurs",
+      "num": 19,
+      "mode": "telepathie",
+      "title": "Funkverkehr nach Mitternacht",
+      "text": "Ein Gedanke, zwei Köpfe, wenig Licht.",
+      "chili": true,
+      "paare": [
+        "Kerzen | Lichterkette",
+        "Langer Kuss | Viele kurze",
+        "Lilli macht den ersten Schritt | Salem macht den ersten Schritt",
+        "Dinner bei Kerzenschein | Pizza auf dem Boden",
+        "Löffelchen außen | Löffelchen innen",
+        "Massage geben | Massage bekommen",
+        "Ausschlafen | Wach bleiben",
+        "🌶️ | 🌶️🌶️🌶️"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 20,
+      "mode": "quiz",
+      "title": "Akte Lilli",
+      "text": "Heute wird Salem geprüft. Du hältst den Rotstift.",
+      "wer": "sie",
+      "fragen": [
+        "Woran merkt man, dass Lilli Hunger hat?",
+        "Womit rettet man einen schlechten Lilli-Tag?",
+        "Welches Kleidungsstück würde Lilli nie wieder hergeben?",
+        "Welche Serie könnte Lilli sofort noch einmal von vorn schauen?",
+        "Welchen Satz sagt Lilli, wenn sie eigentlich sauer ist?",
+        "Was bestellt Lilli in ihrem Lieblingscafé?",
+        "Wovor ekelt sich Lilli am meisten?",
+        "Was war Lillis erster Eindruck von Salem?"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 21,
+      "mode": "bombe",
+      "title": "Heiße Ware, persönlich",
+      "text": "Diesmal geht es um euch.",
+      "kategorien": [
+        "Orte, an denen wir schon zusammen waren",
+        "Kosenamen, auch schreckliche",
+        "Gründe, warum Salem Glück hat",
+        "Essen, das wir schon geteilt haben",
+        "Dinge, die zu zweit mehr Spaß machen"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 22,
+      "mode": "wuerfel",
+      "title": "Doppelter Zufall",
+      "text": "Zwei Stück, keine Ausreden.",
+      "chili": true,
+      "wer": "beide",
+      "runden": 6,
+      "links": [
+        "Küssen",
+        "Flüstern",
+        "Massieren",
+        "Eng tanzen",
+        "Umarmen",
+        "🌶️"
+      ],
+      "rechts": [
+        "10 Sekunden",
+        "eine Minute",
+        "bis jemand lacht",
+        "ohne Hände",
+        "mit geschlossenen Augen",
+        "🌶️"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 23,
+      "mode": "einig",
+      "title": "Kreuzverhör",
+      "text": "Ehrlich währt am längsten. Rot werden auch.",
+      "chili": true,
+      "fragen": [
+        "Wer hat beim ersten Kuss den ersten Schritt gemacht?",
+        "Wer flirtet besser?",
+        "Wer wird schneller rot?",
+        "Wer klaut nachts die Decke?",
+        "Wer kann bei einem langen Blick zuerst nicht mehr ernst bleiben?",
+        "Wer küsst besser? Ehrlich bleiben.",
+        "Wer würde nachts für die andere Person zum Späti laufen?",
+        "Wer freut sich mehr über eine 🌶️-Karte?"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 24,
+      "mode": "slf",
+      "title": "Kofferpacken",
+      "text": "Vorbereitung auf etwas Großes im Norden.",
+      "kategorien": [
+        "Stadt",
+        "Land",
+        "Etwas für den Koffer",
+        "Tier im Norden",
+        "Essen für unterwegs",
+        "Ausrede, um einen Tag länger zu bleiben"
+      ],
+      "runden": 3,
+      "seconds": 90
+    },
+    {
+      "type": "kurs",
+      "num": 25,
+      "mode": "malen",
+      "title": "Picasso fing auch mal an",
+      "text": "Ein Finger genügt.",
+      "runden": 4,
+      "seconds": 60,
+      "woerter": [
+        "Seelöwe",
+        "Norwegen",
+        "Kuss",
+        "Döner",
+        "Fernsehturm",
+        "Löwe",
+        "Schwimmring",
+        "Krone",
+        "Pinguin",
+        "Popcorn",
+        "Fahrrad",
+        "Eisberg",
+        "Kopfkissen",
+        "Regenschirm",
+        "Feuerwerk",
+        "Zelt",
+        "Spiegelei",
+        "Gitarre",
+        "Kaktus",
+        "Schneemann"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 26,
+      "mode": "memory",
+      "title": "Alles doppelt",
+      "text": "Alles hier gibt es zweimal. Dich nur einmal."
+    },
+    {
+      "type": "kurs",
+      "num": 27,
+      "mode": "reaktion",
+      "title": "Nicht blinzeln",
+      "text": "Wer zu früh zuckt, verliert. Wer zu spät zuckt, auch.",
+      "ziel": 5
+    },
+    {
+      "type": "kurs",
+      "num": 28,
+      "mode": "emoji",
+      "title": "Popcorn im Kopf",
+      "text": "Kleine Bilder, großes Kino.",
+      "paare": [
+        "🚢🧊💔 | Titanic",
+        "🦁👑🌅 | Der König der Löwen",
+        "🐠🔍🌊 | Findet Nemo",
+        "⚡🧙🦉 | Harry Potter",
+        "🐀👨‍🍳🥘 | Ratatouille",
+        "👦🏠🎄 | Kevin allein zu Haus",
+        "🏴‍☠️🚢💀 | Fluch der Karibik",
+        "❄️👸⛄ | Die Eiskönigin",
+        "🎹💃🌃 | La La Land",
+        "🦈🏖️😱 | Der weiße Hai"
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 29,
+      "mode": "rad",
+      "title": "Rundlauf",
+      "text": "Es dreht sich. Und dann muss einer ran.",
+      "runden": 3,
+      "felder": [
+        "Salem holt dir sofort, was du trinken möchtest.",
+        "Zwei Minuten Nackenmassage. Für dich, versteht sich.",
+        "Ein Kuss, Länge bestimmst du.",
+        "Salem macht dir ein Kompliment. Auf einem Bein.",
+        "Du suchst das nächste Lied aus, und Salem tanzt.",
+        "Salem ist fünf Minuten lang dein Kissen.",
+        "Rollentausch: Diesmal lobst du den Löwen.",
+        "Hauptgewinn: Such dir irgendein anderes Feld aus."
+      ]
+    },
+    {
+      "type": "kurs",
+      "num": 30,
+      "mode": "echo",
+      "title": "Wie bitte?",
+      "text": "Erst hinhören. Dann nachmachen."
+    },
+    {
+      "type": "kurs",
+      "num": 31,
+      "mode": "slf",
+      "title": "Promi-Alarm",
+      "text": "Klatsch und Tratsch, streng alphabetisch.",
+      "kategorien": [
+        "Promi",
+        "Film oder Serie",
+        "Song",
+        "Marke",
+        "Beruf",
+        "Etwas Peinliches"
+      ],
+      "runden": 3,
+      "seconds": 90
+    },
+    {
+      "type": "kurs",
+      "num": 32,
+      "mode": "ruecken",
+      "title": "Geheimpost",
+      "text": "Zustellung persönlich und ohne Papier.",
+      "woerter": [
+        "Herz",
+        "Stern",
+        "Fisch",
+        "Haus",
+        "Krone",
+        "LILLI",
+        "Kussmund",
+        "Sonne"
+      ]
+    },
+    {
+      "type": "checkin",
+      "num": 1,
+      "title": "Filmabend",
+      "text": "Du wählst den Film. Salem bringt die Snacks und meckert nicht.",
+      "preis": 1,
+      "bild": "film"
+    },
+    {
+      "type": "checkin",
+      "num": 2,
+      "title": "Heiße Schokolade",
+      "text": "Auf Salem, mit Marshmallows. Im Sommer gilt die Karte für Eis.",
+      "preis": 1,
+      "bild": "schoko"
+    },
+    {
+      "type": "checkin",
+      "num": 3,
+      "title": "Playlist-Macht",
+      "text": "Einen ganzen Abend läuft nur deine Musik. Ohne Diskussion.",
+      "preis": 1,
+      "bild": "musik"
+    },
+    {
+      "type": "checkin",
+      "num": 4,
+      "title": "Kaffee ans Bett",
+      "text": "Du bleibst liegen. Der Kaffee kommt zu dir.",
+      "preis": 2,
+      "bild": "kaffee"
+    },
+    {
+      "type": "checkin",
+      "num": 5,
+      "title": "Blumen",
+      "text": "Salem bringt dir Blumen mit. Einfach so, ohne Anlass.",
+      "preis": 2,
+      "bild": "blumen"
+    },
+    {
+      "type": "checkin",
+      "num": 6,
+      "title": "Spaziergang im Grunewald",
+      "text": "Wir zwei, eine Thermoskanne und keine Handys.",
+      "preis": 2,
+      "bild": "wald"
+    },
+    {
+      "type": "checkin",
+      "num": 7,
+      "title": "Hoffotograf",
+      "text": "Salem fotografiert dich, bis ein Bild wirklich perfekt ist.",
+      "preis": 2,
+      "bild": "foto"
+    },
+    {
+      "type": "checkin",
+      "num": 8,
+      "title": "Haushalts-Joker",
+      "text": "Such dir eine Aufgabe aus, auf die du keine Lust hast. Sie gehört jetzt Salem.",
+      "preis": 2,
+      "bild": "haushalt"
+    },
+    {
+      "type": "checkin",
+      "num": 9,
+      "title": "Massage",
+      "text": "Zwanzig Minuten. Die Zeit läuft erst, wenn du bequem liegst.",
+      "preis": 3,
+      "bild": "massage"
+    },
+    {
+      "type": "checkin",
+      "num": 10,
+      "title": "Salem kocht für uns",
+      "text": "Dein Lieblingsessen, und den Abwasch macht er auch.",
+      "preis": 3,
+      "bild": "kochen"
+    },
+    {
+      "type": "checkin",
+      "num": 11,
+      "title": "Frühstück ans Bett",
+      "text": "Das volle Programm auf dem Tablett. Krümel sind erlaubt.",
+      "preis": 4,
+      "bild": "fruehstueck"
+    },
+    {
+      "type": "checkin",
+      "num": 12,
+      "title": "Wunschkarte",
+      "text": "Ein Wunsch frei. Salem erfüllt ihn, solange er machbar ist.",
+      "preis": 5,
+      "bild": "wunsch"
+    },
+    {
+      "type": "checkin",
+      "num": 13,
+      "title": "Müllheld",
+      "text": "Salem bringt den Müll runter. Sogar das Altglas.",
+      "preis": 1,
+      "bild": "muell"
+    },
+    {
+      "type": "checkin",
+      "num": 14,
+      "title": "Spülfrei",
+      "text": "Heute fasst du keinen einzigen Teller an.",
+      "preis": 1,
+      "bild": "spuelen"
+    },
+    {
+      "type": "checkin",
+      "num": 15,
+      "title": "Einkauf erledigt",
+      "text": "Du schreibst die Liste. Salem schleppt.",
+      "preis": 2,
+      "bild": "einkauf"
+    },
+    {
+      "type": "checkin",
+      "num": 16,
+      "title": "Späti-Kurier",
+      "text": "Salem geht los und holt dir, worauf du gerade Lust hast.",
+      "preis": 1,
+      "bild": "spaeti"
+    },
+    {
+      "type": "checkin",
+      "num": 17,
+      "title": "Wäsche-Service",
+      "text": "Waschen, aufhängen, falten. Alles Salem.",
+      "preis": 2,
+      "bild": "waesche"
+    },
+    {
+      "type": "checkin",
+      "num": 18,
+      "title": "Kuschelpflicht",
+      "text": "Dreißig Minuten Kuschellöwe. Handys schlafen auch.",
+      "preis": 1,
+      "bild": "loewe"
+    },
+    {
+      "type": "checkin",
+      "num": 19,
+      "title": "Essen kommt",
+      "text": "Du suchst aus, Salem bestellt und bezahlt.",
+      "preis": 3,
+      "bild": "pizza"
+    },
+    {
+      "type": "checkin",
+      "num": 20,
+      "title": "Du hast recht",
+      "text": "Eine Diskussion deiner Wahl. Salem gibt sofort nach.",
+      "preis": 2,
+      "bild": "recht"
+    },
+    {
+      "type": "spicy",
+      "num": 1,
+      "title": "Spicy Surprise",
+      "text": "Mehr steht hier nicht.",
+      "preis": 2,
+      "stufe": 1
+    },
+    {
+      "type": "spicy",
+      "num": 2,
+      "title": "Spicy Surprise",
+      "text": "Streng geheim. Nur für Mitglieder.",
+      "preis": 3,
+      "stufe": 2
+    },
+    {
+      "type": "spicy",
+      "num": 3,
+      "title": "Spicy Surprise",
+      "text": "Die App weiß von nichts.",
+      "preis": 3,
+      "stufe": 2
+    },
+    {
+      "type": "spicy",
+      "num": 4,
+      "title": "Spicy Surprise",
+      "text": "Salem weiß Bescheid.",
+      "preis": 4,
+      "stufe": 3
+    },
+    {
+      "type": "premium",
+      "num": 1,
+      "title": "Liquidrom",
+      "text": "Ein Abend zu zweit im Salzwasser, mit Musik unter Wasser.",
+      "preis": 6,
+      "bild": "liquidrom"
+    },
+    {
+      "type": "premium",
+      "num": 2,
+      "title": "Reise nach Norwegen",
+      "text": "Eine gemeinsame Reise nach Norwegen. Wann und wohin, planen wir zusammen.",
+      "preis": 12,
+      "bild": "fjord",
+      "highlight": true
+    },
+    {
+      "type": "premium",
+      "num": 3,
+      "title": "Schick essen gehen",
+      "text": "Ein Abend in einem richtig schönen Restaurant. Du suchst es aus.",
+      "preis": 6,
+      "bild": "dinner"
+    },
+    {
+      "type": "premium",
+      "num": 4,
+      "title": "Theaterabend",
+      "text": "Ein Abend im Theater. Du suchst das Stück aus, Salem besorgt die Karten.",
+      "preis": 6,
+      "bild": "theater"
+    },
+    {
+      "type": "premium",
+      "num": 5,
+      "title": "Überraschungs-Date",
+      "text": "Salem plant alles. Du erfährst nur, was du anziehen sollst.",
+      "preis": 4,
+      "bild": "geschenk"
+    },
+    {
+      "type": "bonus",
+      "num": 1,
+      "title": "Willkommen im Club",
+      "text": "Schön, dass du da bist. Hier sind deine ersten Credits.",
+      "credits": 2,
+      "bild": "geschenk"
+    },
+    {
+      "type": "bonus",
+      "num": 2,
+      "title": "Haare sitzen",
+      "text": "Für die beste Frisur im ganzen Becken.",
+      "credits": 1,
+      "bild": "sonne"
+    },
+    {
+      "type": "bonus",
+      "num": 3,
+      "title": "Recht gehabt",
+      "text": "Du hattest neulich recht. Salem gibt es hiermit schriftlich zu.",
+      "credits": 1,
+      "bild": "brief"
+    },
+    {
+      "type": "bonus",
+      "num": 4,
+      "title": "Ruhetag",
+      "text": "Auch Nichtstun ist Training.",
+      "credits": 1,
+      "bild": "kaffee"
+    },
+    {
+      "type": "bonus",
+      "num": 5,
+      "title": "Robbenklatschen",
+      "text": "Klatsch dreimal wie ein Seelöwe. Dann gehört der Credit dir.",
+      "credits": 1,
+      "bild": "show"
+    },
+    {
+      "type": "bonus",
+      "num": 6,
+      "title": "Kurz an dich gedacht",
+      "text": "Diese Karte tut nichts weiter. Salem hat nur an dich gedacht.",
+      "credits": 1,
+      "bild": "kuss"
+    },
+    {
+      "type": "bonus",
+      "num": 7,
+      "title": "Weil du es bist",
+      "text": "Kein Grund. Kein Kleingedrucktes.",
+      "credits": 1,
+      "bild": "wunsch"
+    }
+  ]
+}
